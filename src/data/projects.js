@@ -26,7 +26,7 @@ export const projects = [
     name: 'NextGen Academy',
     description: 'An online academy platform.',
     image: '/images/nextgen-academy.png',
-    demo: 'https://ai-course-platform-seven.vercel.app/',
+    demo: 'https://nextgenacademy2.vercel.app/',
   },
   {
     name: 'DukaLedger',
