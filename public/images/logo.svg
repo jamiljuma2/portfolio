@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Barasa Juma Jamil</title>
+  <desc id="desc">BJ monogram and the words Barasa Juma Jamil, Build, Innovate, Inspire.</desc>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" font-style="italic" paint-order="stroke fill" direction="ltr" unicode-bidi="bidi-override">
+    <text x="38" y="326" font-size="328" fill="#f0f2f3" stroke="#27394b" stroke-width="4">B</text>
+    <text x="261" y="350" font-size="332" fill="#f0f2f3" stroke="#27394b" stroke-width="4">J</text>
+  </g>
+  <path d="M24 371C176 240 373 156 532 84c-6 114-105 201-236 257" fill="none" stroke="#07513d" stroke-width="29" stroke-linecap="round"/>
+  <path d="M24 360C176 229 373 145 532 73c-6 114-105 201-236 257" fill="none" stroke="#25d889" stroke-width="19" stroke-linecap="round"/>
+  <path d="M333 440c119-4 180-42 208-122" fill="none" stroke="#25d889" stroke-width="20" stroke-linecap="round"/>
+  <path d="M599 82v318" stroke="#25d889" stroke-width="5"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="126" letter-spacing="-4" direction="ltr" unicode-bidi="bidi-override">
+    <text x="668" y="208" fill="#f0f2f3">Barasa</text>
+    <text x="668" y="340" fill="#f0f2f3">Juma</text>
+    <text x="1004" y="340" fill="#25d889">Jamil</text>
+  </g>
+  <text x="670" y="419" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="11" fill="#e5f4ec" direction="ltr" unicode-bidi="bidi-override">BUILD <tspan fill="#25d889">•</tspan> INNOVATE <tspan fill="#25d889">•</tspan> INSPIRE</text>
+  <path d="M661 451c260-12 598-12 877-2" fill="none" stroke="#25d889" stroke-width="5" stroke-linecap="round"/>
+</svg>
