@@ -11,6 +11,7 @@ export const projects = [
     name: 'GiveHope',
     description: 'Browse fundraising campaigns and donate with M-Pesa.',
     image: '/images/givehope.png',
+    imageFit: 'contain',
     demo: 'https://donatione.vercel.app/',
   },
   {
