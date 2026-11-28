@@ -2,6 +2,13 @@
 // audience, features, technologies, role, image, status, repo, demo, caseStudy.
 export const projects = [
   {
+    name: 'CampusMarketkKE',
+    description: 'A marketplace for campus students.',
+    image: '/images/campusmarketkke.png',
+    imageRatio: '1.34 / 1',
+    demo: 'https://campusmarketplace1.vercel.app/',
+  },
+  {
     name: 'Numora',
     description: 'Explore virtual numbers from countries around the world.',
     image: '/images/numora.png',
