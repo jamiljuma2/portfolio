@@ -2,7 +2,7 @@
 // audience, features, technologies, role, image, status, repo, demo, caseStudy.
 export const projects = [
   {
-    name: 'CampusMarketkKE',
+    name: 'CampusMarket KE',
     description: 'A marketplace for campus students.',
     image: '/images/campusmarketkke.png',
     imageRatio: '1.34 / 1',
